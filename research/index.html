@@ -4,29 +4,22 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Research Blogs — Pradeep Bolleddu</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Cormorant+Garamond:wght@600&family=Lexend&family=Raleway:ital@1&display=swap" rel="stylesheet">
+    <link href="../fonts/work-sans.css" rel="stylesheet">
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Font Awesome for icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <style>
         body {
-            font-family: 'Inter', sans-serif;
+            font-family: 'Work Sans', Arial, sans-serif;
             @apply bg-gray-50 text-gray-800;
-        }
-        .font-garamond {
-            font-family: 'Cormorant Garamond', serif;
         }
         .text-summary {
             font-size: 15px;
-            font-family: 'Lexend', sans-serif;
         }
         .tag-button {
             font-size: 14px;
         }
         .abstract-text {
-            font-family: 'Raleway', sans-serif;
             font-style: italic;
             font-size: 11px; /* Changed from text-xs for a more noticeable size reduction */
             @apply text-gray-700 p-4 rounded-lg border border-gray-300 shadow-md mt-4 bg-gray-100;
@@ -59,7 +52,7 @@
                 <img src="https://raw.githubusercontent.com/bolledduu/web/main/assests/facial%20recognition.webp" alt="Placeholder image for AI research" class="rounded-lg shadow-md w-40 md:w-56">
             </div>
             <div class="flex-grow">
-                <h3 class="text-2xl font-semibold mb-2 text-gray-900 font-garamond">Advanced Facial Recognition &amp; Emotion Detection</h3>
+                <h3 class="text-2xl font-semibold mb-2 text-gray-900">Advanced Facial Recognition &amp; Emotion Detection</h3>
                 <p class="text-gray-700 mb-2 italic text-summary">Summary: Real-time adaptive AR/VR demos, model architecture notes, dataset pointers, and links to code.</p>
                 <div class="flex space-x-4 text-sm font-medium">
                     <a href="#" class="toggle-abstract text-blue-600 hover:text-blue-800 transition-colors duration-200 flex items-center gap-1" data-target="abstract-1">
@@ -84,7 +77,7 @@
                 <img src="https://raw.githubusercontent.com/bolledduu/web/main/assests/nerf%20results.webp" alt="Placeholder image for 3D models" class="rounded-lg shadow-md w-40 md:w-56">
             </div>
             <div class="flex-grow">
-                <h3 class="text-2xl font-semibold mb-2 text-gray-900 font-garamond">3D Image Models &amp; Building LLMs with Object Detection</h3>
+                <h3 class="text-2xl font-semibold mb-2 text-gray-900">3D Image Models &amp; Building LLMs with Object Detection</h3>
                 <p class="text-gray-700 mb-2 italic text-summary">Summary: NeRF experiments, object-aware retrieval, and integration notes for RAG pipelines.</p>
                 <div class="flex space-x-4 text-sm font-medium">
                     <a href="#" class="toggle-abstract text-blue-600 hover:text-blue-800 transition-colors duration-200 flex items-center gap-1" data-target="abstract-2">
@@ -118,7 +111,7 @@
                 <img src="https://raw.githubusercontent.com/bolledduu/web/main/assests/object%20detection.png" alt="Placeholder image for neural networks" class="rounded-lg shadow-md w-40 md:w-56">
             </div>
             <div class="flex-grow">
-                <h3 class="text-2xl font-semibold mb-2 text-gray-900 font-garamond">Neural Radiance Fields — PyTorch</h3>
+                <h3 class="text-2xl font-semibold mb-2 text-gray-900">Neural Radiance Fields — PyTorch</h3>
                 <p class="text-gray-700 mb-2 italic text-summary">Summary: Implementation details, tips for fast training, and Object detection models examples.</p>
                 <div class="flex space-x-4 text-sm font-medium">
                     <a href="#" target="_blank" rel="noopener" class="text-blue-600 hover:text-blue-800 transition-colors duration-200 flex items-center gap-1">
@@ -141,7 +134,7 @@
                 <img src="https://raw.githubusercontent.com/bolledduu/web/main/assests/mcp%20server.png" alt="Placeholder image for Data Engineering project" class="rounded-lg shadow-md w-40 md:w-56">
             </div>
             <div class="flex-grow">
-                <h3 class="text-2xl font-semibold mb-2 text-gray-900 font-garamond">Building MCP Server in Data warehouse for Table Documentation Engine - Schema Intelligence</h3>
+                <h3 class="text-2xl font-semibold mb-2 text-gray-900">Building MCP Server in Data warehouse for Table Documentation Engine - Schema Intelligence</h3>
                 <p class="text-gray-700 mb-2 italic text-summary">Summary: Creating a server for table documentation using schema intelligence to streamline data management and analysis.</p>
                 <div class="flex space-x-4 text-sm font-medium">
                     <a href="https://bolledduu.github.io/web/assests/schema%20intelligence.pdf" target="_blank" rel="noopener" class="text-blue-600 hover:text-blue-800 transition-colors duration-200 flex items-center gap-1">
@@ -166,7 +159,7 @@
                 <img src="https://raw.githubusercontent.com/bolledduu/web/main/assests/uber%20datapipeline.png" alt="Placeholder image for a data pipeline project" class="rounded-lg shadow-md w-40 md:w-56">
             </div>
             <div class="flex-grow">
-                <h3 class="text-2xl font-semibold mb-2 text-gray-900 font-garamond">Big Data Radiology Detection - Abnormality Using ML</h3>
+                <h3 class="text-2xl font-semibold mb-2 text-gray-900">Big Data Radiology Detection - Abnormality Using ML</h3>
                 <p class="text-gray-700 mb-2 italic text-summary">Summary: This project builds a scalable, big-data pipeline for automated radiologic abnormality detection by training deep learning models on multi-institutional datasets with distributed preprocessing and GPU-accelerated training.
 We leverage state-of-the-art architectures (CNNs & vision transformers), multi-modal fusion, weak supervision and federated learning, plus explainability and uncertainty calibration, to meet clinical sensitivity/specificity targets and enable PACS-integrated deployment.</p>
                 <div class="flex space-x-4 text-sm font-medium">
@@ -188,7 +181,7 @@ We leverage state-of-the-art architectures (CNNs & vision transformers), multi-m
                 <img src="https://raw.githubusercontent.com/bolledduu/web/main/assests/video%20deep%20learning%20(1).gif" alt="Placeholder image for Computer Vision project" class="rounded-lg shadow-md w-40 md:w-56">
             </div>
             <div class="flex-grow">
-                <h3 class="text-2xl font-semibold mb-2 text-gray-900 font-garamond">Image & Video Background Removal using Deep Learning</h3>
+                <h3 class="text-2xl font-semibold mb-2 text-gray-900">Image & Video Background Removal using Deep Learning</h3>
                 <p class="text-gray-700 mb-2 italic text-summary">Summary: Exploring deep learning models for accurate background removal in images and video streams for various applications.</p>
                 <div class="flex space-x-4 text-sm font-medium">
                     <a href="https://github.com/bolleddu15/ResNetVision-Vision-Architecture" target="_blank" rel="noopener" class="text-blue-600 hover:text-blue-800 transition-colors duration-200 flex items-center gap-1">
@@ -211,7 +204,7 @@ We leverage state-of-the-art architectures (CNNs & vision transformers), multi-m
                 <img src="https://raw.githubusercontent.com/bolledduu/web/main/assests/mlops.png" alt="Placeholder image for MLOps project" class="rounded-lg shadow-md w-40 md:w-56">
             </div>
             <div class="flex-grow">
-                <h3 class="text-2xl font-semibold mb-2 text-gray-900 font-garamond">MLOps Pipelines with Auto Feature Engineering</h3>
+                <h3 class="text-2xl font-semibold mb-2 text-gray-900">MLOps Pipelines with Auto Feature Engineering</h3>
                 <p class="text-gray-700 mb-2 italic text-summary">Summary: A project focused on automating MLOps workflows, from data ingestion to model deployment, with integrated feature engineering.</p>
                 <div class="flex space-x-4 text-sm font-medium">
                     <a href="https://github.com/bolleddu15/Data-Engineering_pipelines" target="_blank" rel="noopener" class="text-blue-600 hover:text-blue-800 transition-colors duration-200 flex items-center gap-1">
