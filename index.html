@@ -75,10 +75,17 @@
             font-weight: 400;
         }
 
-        .domain-node {
-            stroke: #6a6a6a;
-            stroke-width: 2px;
+        .knowledge-graph {
+            --domain: #7041b5;
+            --algorithm: #08766f;
         }
+        .domain-key { color: var(--domain); }
+        .algorithm-key { color: var(--algorithm); }
+        .domain-key, .algorithm-key { font-weight: 600; }
+        .domain-node { fill: var(--domain); }
+        .concept-node { fill: var(--algorithm); }
+        .nodes circle { cursor: grab; }
+        .nodes circle:active { cursor: grabbing; }
         h1.font-name, main h2, main h3 {
             font-family: 'Source Serif 4', Georgia, serif;
             letter-spacing: -.015em;
@@ -283,7 +290,7 @@
             <section class="knowledge-graph mb-8" aria-labelledby="knowledge-heading">
                 <h2 id="knowledge-heading" class="text-xl font-normal mb-4">AI topics I enjoy playing around with</h2>
                 <div class="p-4 rounded-xl bg-gradient-to-br from-neutral-50/50 to-white border-2 border-dashed border-neutral-300 shadow-lg">
-                    <p class="text-sm text-gray-600 mb-3">Drag the central domain nodes (larger circles) or the algorithm nodes to interact with the graph.</p>
+                    <p class="text-sm text-gray-600 mb-3">Drag the <span class="domain-key">central domain nodes</span> (larger circles) or the <span class="algorithm-key">algorithm nodes</span> to interact with the graph.</p>
                     <div id="knowledge-graph-container" class="w-full" style="height: 350px;">
                         <svg id="knowledge-graph-svg" class="w-full h-full"></svg>
                     </div>
@@ -363,8 +370,6 @@
                 ]
             };
 
-            const color = d3.scaleOrdinal(["#6a6a6a", "#6a6a6a", "#6a6a6a", "#6a6a6a", "#6a6a6a", "#6a6a6a", "#4a4a4a", "#6a6a6a", "#4e4e4e", "#6a6a6a"]);
-
             const simulation = d3.forceSimulation(graphData.nodes)
                 .force("link", d3.forceLink(graphData.links).id(d => d.id).distance(45).strength(0.6))
                 .force("charge", d3.forceManyBody().strength(-150))
@@ -376,7 +381,7 @@
 
             const link = svg.append("g").attr("class", "links").selectAll("line").data(graphData.links).join("line").attr("class", "link");
             const node = svg.append("g").attr("class", "nodes").selectAll("g").data(graphData.nodes).join("g").call(drag(simulation));
-            node.append("circle").attr("r", d => d.type === 'domain' ? 14 : 8).attr("fill", d => color(d.group)).attr("class", d => d.type === 'domain' ? 'domain-node' : 'concept-node');
+            node.append("circle").attr("r", d => d.type === 'domain' ? 14 : 8).attr("class", d => d.type === 'domain' ? 'domain-node' : 'concept-node');
             node.append("text").attr("class", "node-text").attr("dy", d => d.type === 'domain' ? 2 : 4).attr("x", d => d.type === 'domain' ? 18 : 10).text(d => d.label);
 
             simulation.on("tick", () => {
