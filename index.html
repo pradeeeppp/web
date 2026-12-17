@@ -33,6 +33,27 @@
             filter: drop-shadow(0 1px 1px #24375440);
         }
 
+        main :is(h2, h3, h4) { text-wrap: balance; }
+        .sticker-end { white-space: nowrap; }
+        .heading-sticker {
+            display: inline-block;
+            width: 1.25em;
+            height: 1.25em;
+            vertical-align: -.25em;
+            transform: rotate(-7deg);
+            filter: drop-shadow(0 1px 1px #24375445);
+        }
+        .heading-sticker > :first-child {
+            stroke: white;
+            stroke-width: 5;
+            stroke-linejoin: round;
+            paint-order: stroke;
+        }
+        h1 .heading-sticker { width: 1.15em; height: 1.15em; transform: rotate(8deg); }
+        @media (max-width: 360px) {
+            body h1.font-name { font-size: 8.4vw; }
+        }
+
         /* Tooltip styles */
         .tooltip-container {
             position: relative;
@@ -138,7 +159,14 @@
 <body class="bg-surface text-text font-body">
     <header class="bg-white border-b border-gray-200">
         <div class="relative flex items-center justify-center py-3 px-4 sm:px-6 max-w-5xl mx-auto">
-            <h1 class="text-3xl font-name font-normal tracking-tight text-center">Pradeep Bolleddu</h1>
+            <h1 class="text-3xl font-name font-normal tracking-tight text-center">Pradeep <span class="sticker-end">Bolleddu&nbsp;<svg class="heading-sticker" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+                <path fill="#ad592d" d="M20 5Q31 3 36 14Q41 25 32 23Q30 35 20 35Q10 35 8 23Q-1 25 4 14Q9 3 20 5Z"/>
+                <path fill="#f4b354" d="M9 15C9 1 31 1 31 15L33 24Q33 34 20 34T7 24Z"/>
+                <path fill="#fff2d6" d="M17 19Q20 9 23 19C35 25 27 34 20 34S5 25 17 19"/>
+                <g fill="#40271f"><circle cx="13" cy="18" r="2.2"/><circle cx="27" cy="18" r="2.2"/><path d="M16 22Q20 19 24 22Q23 26 20 26T16 22"/></g>
+                <path fill="#f16c77" d="M17 27H23V30A3 3 0 0 1 17 30Z"/>
+                <path fill="none" stroke="#40271f" stroke-width="1.5" d="M20 25Q17 30 14 26M20 25Q23 30 26 26"/>
+            </svg></span></h1>
         </div>
     </header>
     
@@ -166,7 +194,10 @@
                      onerror="this.onerror=null;this.src='https://placehold.co/400x128/f0fdf4/16a34a?text=Research+Topics';"/>
                 
                 <div class="p-4 flex flex-col items-center">
-                    <h3 class="text-lg font-normal text-gray-800">Research Insights</h3>
+                    <h3 class="text-lg font-normal text-gray-800">Research <span class="sticker-end">Insights&nbsp;<svg class="heading-sticker" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+                        <path fill="#564889" d="M19 5A13 13 0 1 0 25 29L32 36L37 31L30 24A13 13 0 0 0 19 5"/>
+                        <circle cx="19" cy="18" r="9" fill="#8ee3e5"/><path fill="white" d="M18 10L20 16L26 18L20 20L18 26L16 20L10 18L16 16Z"/>
+                    </svg></span></h3>
                     <p class="text-xs text-gray-500 mb-3">Deep dives into AI, CV, and ML systems.</p>
                     <a href="./research/index.html" class="w-full block py-2 bg-neutral-600 text-white font-normal text-center rounded-lg shadow-md hover:bg-neutral-700 transition-colors">
                         Technical Projects
@@ -175,18 +206,26 @@
             </div>
 
             <div class="mt-4 w-full">
-                <h3 class="text-lg font-normal text-gray-800 text-center mb-3">Research Interests</h3>
+                <h3 class="text-lg font-normal text-gray-800 text-center mb-3">Research <span class="sticker-end">Interests&nbsp;<svg class="heading-sticker" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+                    <circle cx="20" cy="20" r="16" fill="#ee7464"/><circle cx="20" cy="20" r="11" fill="#fff5d8"/><circle cx="20" cy="20" r="6" fill="#ee7464"/><path stroke="#314e74" stroke-width="3" d="M20 20L34 6"/><path fill="#198e91" d="M26 14V8L32 3V9H38L32 14Z"/>
+                </svg></span></h3>
                 <div class="space-y-3">
                     <div class="p-3 interest-lavender border rounded-lg shadow-sm">
-                        <h4 class="font-normal text-neutral-800 text-sm">Reinforcement Learning</h4>
+                        <h4 class="font-normal text-neutral-800 text-sm">Reinforcement <span class="sticker-end">Learning&nbsp;<svg class="heading-sticker" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+                            <path fill="#f5ac31" d="M5 8H35Q35 23 26 23L22 27V31H29V35H11V31H18V27L14 23Q5 23 5 8Z"/><path fill="#fff4c4" d="M8 11H12L13 20Q9 18 8 11M32 11H28L27 20Q31 18 32 11M20 10L22 14L27 15L23 18L24 23L20 20L16 23L17 18L13 15L18 14Z"/>
+                        </svg></span></h4>
                         <p class="text-xs text-neutral-700 mt-1">Multi-agent Systems, AI Agents, & Agentic Solutions.</p>
                     </div>
                     <div class="p-3 interest-rose border rounded-lg shadow-sm">
-                        <h4 class="font-normal text-neutral-800 text-sm">Computer Vision & Multimodal AI</h4>
+                        <h4 class="font-normal text-neutral-800 text-sm">Computer Vision & Multimodal <span class="sticker-end">AI&nbsp;<svg class="heading-sticker" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+                            <rect x="4" y="9" width="32" height="24" rx="6" fill="#327c99"/><circle cx="20" cy="21" r="9" fill="#ace8ef"/><circle cx="20" cy="21" r="6" fill="#283963"/><circle cx="18" cy="19" r="2" fill="white"/><circle cx="31" cy="14" r="2" fill="#ffce57"/>
+                        </svg></span></h4>
                         <p class="text-xs text-neutral-700 mt-1">Multimedia Systems & Vision-Language Models.</p>
                     </div>
                     <div class="p-3 interest-lemon border rounded-lg shadow-sm">
-                        <h4 class="font-normal text-neutral-800 text-sm">Large Language Models (LLMs)</h4>
+                        <h4 class="font-normal text-neutral-800 text-sm">Large Language Models <span class="sticker-end">(LLMs)&nbsp;<svg class="heading-sticker" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+                            <path fill="#8960ca" d="M5 7H35V29H18L9 36V29H5Z"/><path stroke="white" stroke-width="4" stroke-linecap="round" d="M13 18h.1M20 18h.1M27 18h.1"/>
+                        </svg></span></h4>
                         <p class="text-xs text-neutral-700 mt-1">Alignment, Pre-training, & AI Safety.</p>
                     </div>
                 </div>
@@ -217,7 +256,9 @@
             </section>
             
             <section class="qualifications mb-8">
-                <h2 class="text-2xl font-normal mb-4 text-gray-900 border-b border-gray-200 pb-2">Qualifications Summary</h2>
+                <h2 class="text-2xl font-normal mb-4 text-gray-900 border-b border-gray-200 pb-2">Qualifications <span class="sticker-end">Summary&nbsp;<svg class="heading-sticker" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+                    <path fill="#347fa1" d="M7 6H33V34H7Z"/><path fill="#ffbf44" d="M13 4H27V11H13Z"/><path fill="none" stroke="white" stroke-width="4" d="M12 21L18 27L29 15"/>
+                </svg></span></h2>
                 <ul class="list-disc pl-5 space-y-2 text-gray-800">
                     <li>Memory systems and observability for long-running, self-improving research agents.</li>
                     <li>Multi-agent orchestration and AI for Science systems.</li>
@@ -229,7 +270,9 @@
 
             <section class="mb-8">
                 <div class="news">
-                    <h2 class="text-lg font-normal mb-2">Project Articles</h2>
+                    <h2 class="text-lg font-normal mb-2">Project <span class="sticker-end">Articles&nbsp;<svg class="heading-sticker" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+                        <path fill="#f8b744" d="M5 35L8 24L28 4L36 12L16 32Z"/><path fill="#ef7275" d="M22 10L28 4L36 12L30 18Z"/><path fill="#47415c" d="M5 35L7 28L12 33Z"/><path stroke="#ffecaf" stroke-width="3" d="M11 26L24 13"/>
+                    </svg></span></h2>
                     <ul class="list-disc pl-5">
                         <li class="mb-2 text-gray-700">
                             Multi-Agent Reinforcement Learning for Real-Time Dynamic Production Scheduling in a Robot Assembly Cell
@@ -254,14 +297,18 @@
             </section>
 
             <section class="selected-publications mb-8">
-                <h2 class="text-xl font-normal mb-4">Selected Publications</h2>
+                <h2 class="text-xl font-normal mb-4">Selected <span class="sticker-end">Publications&nbsp;<svg class="heading-sticker" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+                    <path fill="#258988" d="M4 7Q13 4 20 10Q27 4 36 7V33Q27 30 20 35Q13 30 4 33Z"/><path fill="#fff1c8" d="M7 9Q14 8 19 12V30Q14 26 7 28ZM33 9Q26 8 21 12V30Q26 26 33 28Z"/><path fill="#e95950" d="M26 8H31V23L28 20L26 23Z"/>
+                </svg></span></h2>
 
                 <article id="trustworthy-evidence-integration" class="flex flex-col sm:flex-row gap-4 items-start mb-5">
                     <a href="./assests/CCAS_camera_ready.pdf" target="_blank" rel="noopener" class="shrink-0" aria-label="Read Causal safety in clinical AI workflows paper (PDF)">
                         <img src="./assests/Causal%20Safety%20in%20Clinical%20AI%20Workflows%20(2).png" alt="Causal safety in clinical AI workflows" class="w-32 h-auto object-contain rounded-md shadow-sm" style="width:128px;height:auto" loading="lazy" />
                     </a>
                     <div class="min-w-0 flex-1">
-                        <h3 class="text-neutral-600 font-normal leading-tight"><a href="./assests/CCAS_camera_ready.pdf" target="_blank" rel="noopener" class="hover:underline">Trustworthy Evidence Integration in Clinical Multi-Agent Systems: Causal Steering Against Harmful Tool Actions</a></h3>
+                        <h3 class="text-neutral-600 font-normal leading-tight"><a href="./assests/CCAS_camera_ready.pdf" target="_blank" rel="noopener" class="hover:underline">Trustworthy Evidence Integration in Clinical Multi-Agent Systems: Causal Steering Against Harmful Tool Actions</a>&nbsp;<svg class="heading-sticker" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+                            <path fill="#159885" d="M20 4L34 10V21Q32 31 20 36Q8 31 6 21V10Z"/><path stroke="white" stroke-width="4" d="M20 12V27M12 20H28"/>
+                        </svg></h3>
                     <p class="text-xs text-gray-600 italic mt-1">WACV Fabric workshop</p>
                         <p class="text-xs mt-2"><a href="./assests/CCAS_camera_ready.pdf" target="_blank" rel="noopener" class="text-neutral-600 hover:text-neutral-800 hover:underline font-normal">PDF</a></p>
                     </div>
@@ -272,7 +319,9 @@
                         <img src="./assests/main_arch.png" alt="Video restoration and speaking-state detection architecture" class="w-32 h-auto object-contain rounded-md shadow-sm" style="width:128px;height:auto" loading="lazy" />
                     </a>
                     <div class="min-w-0 flex-1">
-                        <h3 class="text-neutral-600 font-normal leading-tight"><a href="./assests/16_Toward_Reliable_Visible_Tra%20(1).pdf" target="_blank" rel="noopener" class="hover:underline">Toward Reliable Visible-Track Speaking-State Detection Under Video Restoration</a></h3>
+                        <h3 class="text-neutral-600 font-normal leading-tight"><a href="./assests/16_Toward_Reliable_Visible_Tra%20(1).pdf" target="_blank" rel="noopener" class="hover:underline">Toward Reliable Visible-Track Speaking-State Detection Under Video Restoration</a>&nbsp;<svg class="heading-sticker" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+                            <circle cx="20" cy="20" r="16" fill="#5679c1"/><path fill="white" d="M16 11L30 20L16 29Z"/>
+                        </svg></h3>
                     <p class="text-xs text-gray-600 italic mt-1">WACV 2027 Workshop WVAQ Submission</p>
                     <p class="text-xs text-gray-500 mt-1">Submitted <time datetime="2026-10-13">13 Oct 2026</time> · Modified <time datetime="2026-10-20">20 Oct 2026</time></p>
                         <p class="text-xs mt-2"><a href="./assests/16_Toward_Reliable_Visible_Tra%20(1).pdf" target="_blank" rel="noopener" class="text-neutral-600 hover:text-neutral-800 hover:underline font-normal">PDF</a></p>
@@ -309,7 +358,9 @@
             </section>
 
             <section class="knowledge-graph mb-8" aria-labelledby="knowledge-heading">
-                <h2 id="knowledge-heading" class="text-xl font-normal mb-4">AI topics I enjoy playing around with</h2>
+                <h2 id="knowledge-heading" class="text-xl font-normal mb-4">AI topics I enjoy playing around <span class="sticker-end">with&nbsp;<svg class="heading-sticker" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+                    <path fill="#7651bb" d="M12 10H28Q34 10 36 28Q36 38 25 29H15Q4 38 4 28Q6 10 12 10Z"/><path stroke="white" stroke-width="3" d="M9 20H19M14 15V25"/><circle cx="25" cy="22" r="2.5" fill="#75f0ca"/><circle cx="30" cy="17" r="2.5" fill="#ffd966"/>
+                </svg></span></h2>
                 <div class="p-4 rounded-xl bg-gradient-to-br from-neutral-50/50 to-white border-2 border-dashed border-neutral-300 shadow-lg">
                     <p class="text-sm text-gray-600 mb-3">Drag the <span class="domain-key">central domain nodes</span> (larger circles) or the <span class="algorithm-key">algorithm nodes</span> to interact with the graph.</p>
                     <div id="knowledge-graph-container" class="w-full" style="height: 350px;">
